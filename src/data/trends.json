@@ -1,0 +1,47 @@
+{
+  "source": "Google Trends, search term \"Münster\", region Germany, daily, 10 Nov 2025 - 17 Dec 2025 (retrieved 2026-11-30 from trends.google.com)",
+  "note": "Values are relative search interest: 100 = the day with the highest interest within this time range.",
+  "daily": [
+    {"date": "2025-11-10", "value": 58}, {"date": "2025-11-11", "value": 57}, {"date": "2025-11-12", "value": 59},
+    {"date": "2025-11-13", "value": 59}, {"date": "2025-11-14", "value": 59}, {"date": "2025-11-15", "value": 56},
+    {"date": "2025-11-16", "value": 54}, {"date": "2025-11-17", "value": 51}, {"date": "2025-11-18", "value": 58},
+    {"date": "2025-11-19", "value": 60}, {"date": "2025-11-20", "value": 55}, {"date": "2025-11-21", "value": 59},
+    {"date": "2025-11-22", "value": 100}, {"date": "2025-11-23", "value": 54}, {"date": "2025-11-24", "value": 56},
+    {"date": "2025-11-25", "value": 57}, {"date": "2025-11-26", "value": 58}, {"date": "2025-11-27", "value": 56},
+    {"date": "2025-11-28", "value": 58}, {"date": "2025-11-29", "value": 55}, {"date": "2025-11-30", "value": 78},
+    {"date": "2025-12-01", "value": 59}, {"date": "2025-12-02", "value": 57}, {"date": "2025-12-03", "value": 59},
+    {"date": "2025-12-04", "value": 59}, {"date": "2025-12-05", "value": 94}, {"date": "2025-12-06", "value": 59},
+    {"date": "2025-12-07", "value": 84}, {"date": "2025-12-08", "value": 68}, {"date": "2025-12-09", "value": 62},
+    {"date": "2025-12-10", "value": 61}, {"date": "2025-12-11", "value": 65}, {"date": "2025-12-12", "value": 60},
+    {"date": "2025-12-13", "value": 60}, {"date": "2025-12-14", "value": 66}, {"date": "2025-12-15", "value": 58},
+    {"date": "2025-12-16", "value": 58}, {"date": "2025-12-17", "value": 58}
+  ],
+  "topQueries": [
+    {"query": "preußen münster", "value": 100}, {"query": "uni münster", "value": 53},
+    {"query": "weihnachtsmarkt münster", "value": 49}, {"query": "münster wetter", "value": 45},
+    {"query": "münster tatort", "value": 35}, {"query": "münster schalke", "value": 30},
+    {"query": "preußen münster – schalke", "value": 22}, {"query": "hotel münster", "value": 19},
+    {"query": "fh münster", "value": 18}, {"query": "preußen münster – hannover 96", "value": 16},
+    {"query": "stadt münster", "value": 14}, {"query": "cineplex münster", "value": 13},
+    {"query": "restaurant münster", "value": 13}, {"query": "münster weihnachtsmarkt 2025", "value": 12},
+    {"query": "dom münster", "value": 10}
+  ],
+  "risingQueries": [
+    {"query": "preußen münster – schalke", "label": "Breakout"},
+    {"query": "xmas lights münster", "label": "Breakout"},
+    {"query": "darmstadt 98 – preußen münster", "label": "+1,650%"},
+    {"query": "arminia – preußen münster", "label": "+1,500%"},
+    {"query": "münster schalke", "label": "+1,150%"},
+    {"query": "öffnungszeiten weihnachtsmarkt münster", "label": "+1,050%"},
+    {"query": "münster tatort heute", "label": "+800%"},
+    {"query": "preußen münster – hannover 96", "label": "+600%"},
+    {"query": "überwasserkirche münster", "label": "+350%"},
+    {"query": "weihnachtsmarkt münster", "label": "+300%"}
+  ],
+  "risingNote": "Rising queries filtered to Münster-related terms (matches between other clubs, other towns named Münster and queries naming private persons were removed).",
+  "topTopics": [
+    {"topic": "SC Preußen Münster", "value": 6}, {"topic": "Tatort (TV series)", "value": 2},
+    {"topic": "FC Schalke 04", "value": 2}, {"topic": "Hannover 96", "value": 1},
+    {"topic": "Arminia Bielefeld", "value": 1}, {"topic": "Cineplex", "value": 1}
+  ]
+}

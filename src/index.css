@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-slate-50 font-sans text-slate-900 antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Recharts: calm axes and tooltips */
+.recharts-cartesian-axis-tick-value { fill: #5b6576; font-size: 12px; }
+.recharts-label { fill: #5b6576; font-size: 12px; }
+.recharts-legend-item-text { color: #334155 !important; font-size: 12.5px; }
+.recharts-surface:focus, .recharts-wrapper:focus, .recharts-sector:focus { outline: none; }
+
+/* Printing / PDF export of the weekly report */
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .print-full { margin: 0 !important; padding: 0 !important; width: 100% !important; max-width: none !important; }
+  .print-break { break-before: page; }
+  .print-avoid { break-inside: avoid; }
+}

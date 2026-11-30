@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+Thumbs.db
+*.log
+.vite
+# large raw exports stay out of the repository
+*.xlsx
+# local editor/agent settings
+.claude/
+# first prototype (kept locally, not part of the app)
+muenster-city-pulse/
+muenster-city-pulse.zip
